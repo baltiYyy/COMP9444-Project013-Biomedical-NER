@@ -1,5 +1,7 @@
 # COMP9444 Project 013 – Biomedical Named Entity Recognition
 
+[English](README.md) | [简体中文](README_zh-CN.md)
+
 This project studies disease named entity recognition and cross-dataset generalization in biomedical abstracts. We compare four transformer encoders trained on NCBI Disease, evaluate their transfer to BC5CDR, and investigate regularization and domain-adaptive pretraining with PubMedBERT.
 
 **Final deliverables:** [Notebook](notebooks/COMP9444_Final.ipynb) · [Report](report/COMP9444_Project_Report.pdf) · [Presentation](presentation/COMP9444_Project_Presentation.pptx)
