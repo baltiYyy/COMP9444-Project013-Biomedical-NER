@@ -1,0 +1,124 @@
+{
+  "repository": "baltiYyy/COMP9444-Project013-Biomedical-NER",
+  "no_training": true,
+  "full_notebook_replay": false,
+  "missing_artifacts": [
+    "Six original enhancement run bundles under outputs/"
+  ],
+  "notebook": {
+    "cells": 148,
+    "code_cells": 70,
+    "all_original_outputs_preserved": true,
+    "training_parameters_unchanged": true,
+    "changed_source_cell_indices_zero_based": [
+      1,
+      2,
+      3,
+      46
+    ],
+    "saved_execution_errors": 0
+  },
+  "installed_requirements": {
+    "torch": "2.14.0+cu130",
+    "transformers": "4.57.6",
+    "accelerate": "1.15.0",
+    "pandas": "2.3.3",
+    "seqeval": "1.2.2",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9",
+    "nltk": "3.10.4",
+    "requests": "2.34.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.3.0",
+    "ipython": "8.39.0",
+    "huggingface_hub": "0.36.2",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0"
+  },
+  "preservation": {
+    "original_small_files_checked": 176,
+    "public_path_redactions_retained": 14,
+    "report_and_presentation_byte_identical": true,
+    "original_results_data_and_src_preserved": true,
+    "local_weights_hash_verified": 10
+  },
+  "presentation_slides": 21,
+  "publication_checks": {
+    "tracked_files": 154,
+    "largest_file_bytes": 6878422,
+    "tracked_weights_or_caches": 0,
+    "secret_or_personal_path_findings": [],
+    "ignore_rules_verified": true,
+    "git_diff_check": "passed"
+  },
+  "root_lookup": {
+    "repository_root": "passed",
+    "notebooks_directory": "passed",
+    "missing_outputs_diagnostic": "passed",
+    "readme_local_links": "passed"
+  },
+  "data_preparation": {
+    "ncbi_rebuilt_splits": {
+      "train": 5129,
+      "dev": 882,
+      "test": 885
+    },
+    "ncbi_exports_semantically_identical": true,
+    "ncbi_exports_byte_identical": true,
+    "bc5cdr_test_documents": 500,
+    "bc5cdr_test_sentences": 4818,
+    "bc5cdr_test_disease_mentions": 4371,
+    "bc5cdr_adaptation_documents": 500,
+    "heldout_pmid_overlap": 0,
+    "network_calls": 0,
+    "writes_to_original_data_or_results": 0
+  },
+  "pretrained_recovery": "Existing weights validate; absent ignored weights reach the pinned download branch (network mocked).",
+  "baseline_smoke_tests": [
+    {
+      "model": "bert_base",
+      "samples": 2,
+      "device": "CPU",
+      "finite_forward_pass": true,
+      "forced_chunk_gold_roundtrip": true,
+      "dropped_tokens": 0,
+      "changed_labels_vs_saved_dev": 0
+    },
+    {
+      "model": "biobert",
+      "samples": 2,
+      "device": "CPU",
+      "finite_forward_pass": true,
+      "forced_chunk_gold_roundtrip": true,
+      "dropped_tokens": 0,
+      "changed_labels_vs_saved_dev": 0
+    },
+    {
+      "model": "pubmedbert",
+      "samples": 2,
+      "device": "CPU",
+      "finite_forward_pass": true,
+      "forced_chunk_gold_roundtrip": true,
+      "dropped_tokens": 0,
+      "changed_labels_vs_saved_dev": 0
+    },
+    {
+      "model": "scibert",
+      "samples": 2,
+      "device": "CPU",
+      "finite_forward_pass": true,
+      "forced_chunk_gold_roundtrip": true,
+      "dropped_tokens": 0,
+      "changed_labels_vs_saved_dev": 0
+    }
+  ],
+  "report_pages": 5,
+  "final_metric_export": {
+    "stored_notebook_rows": 20,
+    "new_evaluation_results_written": false,
+    "report_tables_II_and_IV_crosscheck": "All 20 F1 and 20 BC5CDR precision/recall values agree after rounding."
+  },
+  "checked_on": "2026-11-29",
+  "scope": "Repository organization and offline lightweight checks; retired local files were checked in an archive outside the repository. The supplied final notebook was not replayed in full."
+}

@@ -1,16 +1,40 @@
-# Local environments and interpreter caches
+# Python environments and interpreter/notebook caches
 .venv/
 venv/
 env/
+.tox/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-# Download caches and temporary files
+
+# Model weights and serialized training state: keep locally, never add to Git
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.tflite
+*.pkl
+*.pickle
+*.joblib
+checkpoint-*/
+checkpoints/
+
+# Hugging Face/download caches and temporary training logs
 .cache/
 .hf_cache/
+hf_cache/
+wandb/
+lightning_logs/
+mlruns/
+runs/
+events.out.tfevents.*
 tmp/
 temp/
 *.tmp
@@ -19,7 +43,11 @@ temp/
 *.bak
 .DS_Store
 Thumbs.db
-# Credentials and private keys (tokenizer files remain tracked)
+
+# Local course handouts retained for reference
+/reference/
+
+# Credentials and private keys (model/tokenizer configuration stays tracked)
 .env
 .env.*
 !.env.example
@@ -33,5 +61,3 @@ id_rsa
 id_ed25519
 .aws/
 .ssh/
-# Optional serialized host-specific training metadata; JSON configuration is retained
-**/training_args.bin

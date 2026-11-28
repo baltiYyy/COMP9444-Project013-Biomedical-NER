@@ -1,0 +1,21 @@
+stage,model,dataset,precision,recall,f1,source_cell_index
+initial,BERT-base,NCBI Test,0.828063,0.872917,0.849899,93
+initial,BioBERT Initial,NCBI Test,0.856578,0.902083,0.878742,93
+initial,PubMedBERT,NCBI Test,0.871166,0.887500,0.879257,93
+initial,SciBERT,NCBI Test,0.857285,0.894792,0.875637,93
+initial,BERT-base,BC5CDR Test,0.598025,0.582018,0.589913,97
+initial,BioBERT Initial,BC5CDR Test,0.696854,0.628460,0.660893,97
+initial,PubMedBERT,BC5CDR Test,0.716280,0.657287,0.685517,97
+initial,SciBERT,BC5CDR Test,0.671364,0.643102,0.656929,97
+enhancement,Baseline,NCBI Test,0.854839,0.883333,0.868852,131
+enhancement,Baseline,BC5CDR Test,0.707471,0.665065,0.685613,131
+enhancement,FGM,NCBI Test,0.867155,0.863542,0.865344,131
+enhancement,FGM,BC5CDR Test,0.716234,0.636925,0.674255,131
+enhancement,R-Drop,NCBI Test,0.867005,0.889583,0.878149,131
+enhancement,R-Drop,BC5CDR Test,0.729327,0.671929,0.699452,131
+enhancement,FGM + R-Drop,NCBI Test,0.874608,0.871875,0.873239,131
+enhancement,FGM + R-Drop,BC5CDR Test,0.716719,0.625715,0.668132,131
+enhancement,Domain adaptation,NCBI Test,0.858434,0.890625,0.874233,131
+enhancement,Domain adaptation,BC5CDR Test,0.711106,0.687028,0.698860,131
+enhancement,Domain adaptation + R-Drop,NCBI Test,0.861476,0.887500,0.874295,131
+enhancement,Domain adaptation + R-Drop,BC5CDR Test,0.732656,0.676504,0.703461,131

@@ -1,0 +1,15 @@
+{
+  "source_notebook": "notebooks/COMP9444_Final.ipynb",
+  "source_original_filename": "COMP9444_Notebook_Focused(2).ipynb",
+  "source_original_sha256": "582ed80d594aec86b196129fed5a6809ca2cc3096e64b9933f1080f3d1a5ab76",
+  "source_notebook_sha256": "ccc2e8c28799fb0014348156dd430ff2b7988eb95090b9d3505409ddacfdc249",
+  "source_cell_indices_zero_based": [
+    93,
+    97,
+    131
+  ],
+  "extraction": "Strict entity metrics transcribed programmatically from the supplied notebook's text/plain DataFrame outputs, at their stored six-decimal precision.",
+  "report_crosscheck": "F1 percentages agree with final report Tables II and IV after rounding; gain in percentage points uses the report's unrounded-score calculation.",
+  "new_inference_or_training": false,
+  "all_original_cell_outputs_preserved": true
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "BC5CDR",
+  "source_url": "https://huggingface.co/datasets/bigbio/bc5cdr/resolve/6ba1463320d003e8232dfa0c3ee9aaa2559998ec/CDR_Data.zip",
+  "dataset_revision": "6ba1463320d003e8232dfa0c3ee9aaa2559998ec",
+  "archive_sha256": "0a359a7f038d283a7b05b084fa73de014e7410e1f5d7034bf3fd01f016fc2444",
+  "files": {
+    "CDR_TrainingSet.PubTator.txt": {
+      "sha256": "7afcec134e3d4871e74b0398d92850d3c9ac94c0bdc780003f2d60184c012bd8",
+      "bytes": 1129998,
+      "documents": 500,
+      "disease_mentions": 4089,
+      "archive_member": "CDR_Data/CDR.Corpus.v010516/CDR_TrainingSet.PubTator.txt"
+    },
+    "CDR_TestSet.PubTator.txt": {
+      "sha256": "a3c48d5f35bdfce20c2371778abedc9fd24d1da092207072e5181ad53c8d0e2f",
+      "bytes": 1168687,
+      "documents": 500,
+      "disease_mentions": 4371,
+      "archive_member": "CDR_Data/CDR.Corpus.v010516/CDR_TestSet.PubTator.txt"
+    }
+  },
+  "use": {
+    "train": "Unlabelled titles and abstracts for MLM only; annotations ignored.",
+    "test": "Disease-only evaluation; no training.",
+    "dev": "Not used."
+  },
+  "verification": "Train matches the SHA-256 pinned in the final notebook; Test has 500 documents and 4,371 disease mentions."
+}
